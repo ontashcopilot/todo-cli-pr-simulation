@@ -1,0 +1,10 @@
+{
+  "name": "todo-cli-pr-simulation",
+  "version": "1.0.0",
+  "description": "A small CLI todo app for practicing GitHub pull requests",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  }
+}
